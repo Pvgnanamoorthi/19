@@ -3,6 +3,8 @@ import FadeIn from '../components/FadeIn';
 
 //const DECOR_BASE = '/images';
 const DECOR_BASE = `${import.meta.env.BASE_URL}images`;
+const CAKE_LOGO = `${DECOR_BASE}/cakeslicesort-logo.png`;
+const JR_AGENT_LOGO = `${DECOR_BASE}/jr-agent-logo.png`;
 
 
 export default function ExperienceSection() {
@@ -88,20 +90,30 @@ export default function ExperienceSection() {
                 }}
               >
                 <div>
+                  <div className="flex items-center gap-3 sm:gap-4">
+                    <img
+                      src={CAKE_LOGO}
+                      alt="CakeSliceSort game logo"
+                      className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl object-cover flex-shrink-0"
+                      style={{ border: '1px solid rgba(215, 226, 234, 0.2)' }}
+                    />
+                    <div className="min-w-0">
+                      <p
+                        className="uppercase tracking-widest text-[0.65rem] sm:text-xs"
+                        style={{ color: '#D7E2EA', opacity: 0.55 }}
+                      >
+                        Lead Game Designer &amp; Developer
+                      </p>
+                      <h4
+                        className="font-medium uppercase mt-1.5 text-base sm:text-lg"
+                        style={{ color: '#D7E2EA' }}
+                      >
+                        CakeSliceSort / Mia &amp; Max : CakeSort
+                      </h4>
+                    </div>
+                  </div>
                   <p
-                    className="uppercase tracking-widest text-[0.65rem] sm:text-xs"
-                    style={{ color: '#D7E2EA', opacity: 0.55 }}
-                  >
-                    Lead Game Designer &amp; Developer
-                  </p>
-                  <h4
-                    className="font-medium uppercase mt-1.5 text-base sm:text-lg"
-                    style={{ color: '#D7E2EA' }}
-                  >
-                    CakeSliceSort / Mia &amp; Max : CakeSort
-                  </h4>
-                  <p
-                    className="font-light leading-relaxed mt-2 text-xs sm:text-sm"
+                    className="font-light leading-relaxed mt-3 text-xs sm:text-sm"
                     style={{ color: '#D7E2EA', opacity: 0.65 }}
                   >
                     Worked as Lead Game Designer and Developer on CakeSliceSort for Android and Mia &amp; Max : CakeSort for App Store.
@@ -137,20 +149,30 @@ export default function ExperienceSection() {
                 }}
               >
                 <div>
+                  <div className="flex items-center gap-3 sm:gap-4">
+                    <img
+                      src={JR_AGENT_LOGO}
+                      alt="Jr Agent Family Mission game logo"
+                      className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl object-cover flex-shrink-0"
+                      style={{ border: '1px solid rgba(215, 226, 234, 0.2)' }}
+                    />
+                    <div className="min-w-0">
+                      <p
+                        className="uppercase tracking-widest text-[0.65rem] sm:text-xs"
+                        style={{ color: '#D7E2EA', opacity: 0.55 }}
+                      >
+                        Game Developer
+                      </p>
+                      <h4
+                        className="font-medium uppercase mt-1.5 text-base sm:text-lg"
+                        style={{ color: '#D7E2EA' }}
+                      >
+                        Jr Agent Family Mission Game
+                      </h4>
+                    </div>
+                  </div>
                   <p
-                    className="uppercase tracking-widest text-[0.65rem] sm:text-xs"
-                    style={{ color: '#D7E2EA', opacity: 0.55 }}
-                  >
-                    Game Developer
-                  </p>
-                  <h4
-                    className="font-medium uppercase mt-1.5 text-base sm:text-lg"
-                    style={{ color: '#D7E2EA' }}
-                  >
-                    Jr Agent Family Mission Game
-                  </h4>
-                  <p
-                    className="font-light leading-relaxed mt-2 text-xs sm:text-sm"
+                    className="font-light leading-relaxed mt-3 text-xs sm:text-sm"
                     style={{ color: '#D7E2EA', opacity: 0.65 }}
                   >
                     A story-driven game featuring Grandpa&apos;s funny game and puzzles left for his grandchildren during summer holiday. Worked as the Game Developer for the entire game.
